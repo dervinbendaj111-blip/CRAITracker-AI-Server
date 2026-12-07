@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: craitracker-ai
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: CRAI_API_KEY
+        generateValue: true
+      - key: MODEL_PATH
+        value: models/clash_royale_cards.pt
